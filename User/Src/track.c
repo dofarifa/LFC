@@ -1,7 +1,7 @@
 /**
  * @file    track.c
  * @brief   8 路灰度巡线实现 (查表法偏差估计 + 预检测状态机)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

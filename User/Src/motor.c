@@ -1,7 +1,7 @@
 /**
  * @file    motor.c
  * @brief   电机驱动实现 (TIM1 双通道 PWM + 方向引脚)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

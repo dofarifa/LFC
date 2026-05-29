@@ -1,7 +1,7 @@
 /**
  * @file    encoder.c
  * @brief   编码器读取实现 (TIM2/TIM3 正交编码器, 读取后清零)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

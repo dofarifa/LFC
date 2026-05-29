@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal_rcc_ex.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   Header file of RCC HAL Extension module.
   ******************************************************************************
   * @attention

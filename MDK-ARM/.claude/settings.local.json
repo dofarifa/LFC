@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/Stm32/LFC/Core/**)",
+      "Read(//d/Stm32/LFC/User/**)"
+    ]
+  }
+}

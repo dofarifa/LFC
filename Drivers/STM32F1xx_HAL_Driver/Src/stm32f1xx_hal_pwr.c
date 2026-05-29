@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal_pwr.c
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   PWR HAL module driver.
   *
   *          This file provides firmware functions to manage the following

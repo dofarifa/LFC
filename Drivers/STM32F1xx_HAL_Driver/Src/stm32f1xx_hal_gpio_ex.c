@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal_gpio_ex.c
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   GPIO Extension HAL module driver.
   *         This file provides firmware functions to manage the following
   *          functionalities of the General Purpose Input/Output (GPIO) extension peripheral.

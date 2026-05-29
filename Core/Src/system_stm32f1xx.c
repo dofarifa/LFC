@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    system_stm32f1xx.c
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   CMSIS Cortex-M3 Device Peripheral Access Layer System Source File.
   * 
   * 1.  This file provides two functions and one global variable to be called from 

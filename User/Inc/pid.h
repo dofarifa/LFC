@@ -1,7 +1,7 @@
 /**
  * @file    pid.h
  * @brief   PID 控制器模块 (增量式 + 位置式)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

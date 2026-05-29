@@ -1,7 +1,7 @@
 /**
  * @file    track.h
  * @brief   8 路灰度巡线模块 (查表法 + 预检测状态机)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

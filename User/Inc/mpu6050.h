@@ -1,7 +1,7 @@
 /**
  * @file    mpu6050.h
  * @brief   MPU6050 姿态传感器模块 (I2C + 卡尔曼滤波 + 动态零漂校准)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

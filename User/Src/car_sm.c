@@ -1,7 +1,7 @@
 /**
  * @file    car_sm.c
  * @brief   小车状态机实现 (整圈模式 + 8字模式)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-29
  */
 

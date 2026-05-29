@@ -1,7 +1,7 @@
 /**
  * @file    car_sm.h
  * @brief   小车状态机模块 (整圈 + 8字 两种运行模式)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-29
  */
 

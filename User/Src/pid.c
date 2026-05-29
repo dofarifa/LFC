@@ -1,7 +1,7 @@
 /**
  * @file    pid.c
  * @brief   PID 控制器实现 (增量式 + 位置式)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

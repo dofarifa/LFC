@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal.c
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   HAL module driver.
   *          This is the common part of the HAL initialization
   *

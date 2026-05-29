@@ -1,7 +1,7 @@
 /**
  * @file    motor.h
  * @brief   电机驱动模块 (TIM1 PWM + GPIO 方向控制)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

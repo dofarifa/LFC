@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   CMSIS STM32F1xx Device Peripheral Access Layer Header File. 
   *
   *          The file is the unique include file that the application programmer

@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_ll_bus.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   Header file of BUS LL module.
 
   @verbatim

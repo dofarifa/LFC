@@ -1,7 +1,7 @@
 /**
  * @file    VOFA.h
  * @brief   VOFA 上位机串口通信模块 (波形显示 + 参数调参)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal_flash_ex.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   Header file of Flash HAL Extended module.
   ******************************************************************************
   * @attention

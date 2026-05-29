@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_ll_usart.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   Header file of USART LL module.
   ******************************************************************************
   * @attention

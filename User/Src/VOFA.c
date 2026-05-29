@@ -1,7 +1,7 @@
 /**
  * @file    VOFA.c
  * @brief   VOFA 上位机串口通信实现 (JustFloat 协议 + 参数调参)
- * @author  liukai
+ * @author  dofarifa
  * @date    2026-05-08
  */
 

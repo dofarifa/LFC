@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal_exti.c
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   EXTI HAL module driver.
   *          This file provides firmware functions to manage the following
   *          functionalities of the Extended Interrupts and events controller (EXTI) peripheral:

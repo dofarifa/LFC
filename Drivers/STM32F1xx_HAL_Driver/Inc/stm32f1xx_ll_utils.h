@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_ll_utils.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   Header file of UTILS LL module.
   ******************************************************************************
   * @attention

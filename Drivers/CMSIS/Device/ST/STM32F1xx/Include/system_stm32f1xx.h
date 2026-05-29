@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    system_stm32f1xx.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   CMSIS Cortex-M3 Device Peripheral Access Layer System Header File.
   ******************************************************************************
   * @attention

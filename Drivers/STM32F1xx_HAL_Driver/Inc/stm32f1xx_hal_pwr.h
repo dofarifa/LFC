@@ -1,7 +1,7 @@
 /**
   ******************************************************************************
   * @file    stm32f1xx_hal_pwr.h
-  * @author  MCD Application Team
+  * @author  dofarifa
   * @brief   Header file of PWR HAL module.
   ******************************************************************************
   * @attention
