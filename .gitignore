@@ -1,0 +1,43 @@
+# ===== STM32CubeMX =====
+.mxproject
+
+# ===== Keil MDK Build Output =====
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.bin
+*.lnp
+*.lst
+*.map
+*.htm
+*.build_log.htm
+*.dep
+*.iex
+*.sct
+
+# Build output directory
+MDK-ARM/LFC/
+
+# EventRecorder
+*.scvd
+
+# ===== Keil MDK User-Specific =====
+*.uvguix.*
+*.uvguix.*.crf
+JLinkSettings.ini
+*.uvoptx
+
+# ===== Debug =====
+*.dbgconf
+
+# ===== General =====
+*.bak
+*.tmp
+.vs/
+.vscode/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
